@@ -87,15 +87,15 @@ Cover the following categories, using the question bank for prompts and follow-u
 4. Treat pixel estimates and inferred behavior as approximate. A screenshot does not reveal exact tokens, responsive rules, interaction behavior, source assets, or accessibility. Ask the user to confirm which observed traits should become product rules.
 5. Do not save reference images by default. Save only when reuse is useful and the user asks for persistence or approves the proposed path. Preserve the supplied original unchanged when possible; do not overwrite a prior reference.
 6. Follow the project's existing reference library. If none exists and saving is approved, use `docs/design-references/` (or the existing design documentation location), create a descriptive subfolder, and maintain a concise `index.md` with relative image links, source/provenance, role, capture date if known, viewport if known, and limitations.
-7. In `DESIGN.md`, link to each retained image with a relative path and summarize the relevant observations and approved decisions. Keep image observations distinct from canonical tokens and explicitly state when values are approximate.
-8. If references are not retained, still describe relevant non-sensitive observations and confirmed decisions in `DESIGN.md`; mark the image as not stored rather than linking to a temporary attachment.
+7. In the chosen design record, link to each retained image with a relative path and summarize the relevant observations and approved decisions. Keep image observations distinct from canonical tokens and explicitly state when values are approximate.
+8. If references are not retained, still describe relevant non-sensitive observations and confirmed decisions in the chosen design record; mark the image as not stored rather than linking to a temporary attachment.
 
-## 7. Synthesize decisions into `DESIGN.md`
+## 7. Synthesize decisions into the design record
 
-1. Read [the design file contract](references/design-file-contract.md) before creating or substantially restructuring the file. Start a new Google-format file with [the template](assets/DESIGN.template.md); do not migrate existing records by default.
-2. Create or update `DESIGN.md` in the repository's established documentation/design-system location. Use the repository root only when no clearer authoritative location exists.
-3. Put exact, reusable values in YAML front matter or section-level YAML blocks. Use token references for repeated decisions instead of copying raw values.
-4. Write rationale in the canonical section order: Overview, Colors, Typography, Layout, Elevation & Depth, Shapes, Motion & Micro-interaction, Voice & Content Strategy, Components, and Do's and Don'ts.
+1. For a new or substantially restructured Google-format file, read [the design file contract](references/design-file-contract.md); start new files with [the template](assets/DESIGN.template.md). Do not load these resources for an unrelated format or migrate existing records by default.
+2. Update the authoritative record selected in Step 1. If creating an approved new `DESIGN.md`, use the established documentation/design-system location, or the repository root only when there is no clearer home.
+3. For Google-format `DESIGN.md`, use its canonical section order and YAML token schema; reuse token references for repeated values. For other formats, preserve their organization and conventions.
+4. Describe the rationale in the record's appropriate sections without creating a parallel source of truth.
 5. Record the source and status of decisions where useful: user-approved, existing implementation, brand constraint, external reference, inferred implementation detail, or unresolved.
 6. Describe what each token means and where it may be used. A color name alone is insufficient; explain its semantic role and allowed contexts.
 7. Capture component anatomy, variants, states, responsive behavior, content constraints, accessibility requirements, and links to existing component source where available.
